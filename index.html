@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Login Page</title>
+    <title>KPRCAS Login</title>
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #f2f2f2;
+            background: #f4f6f9;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -16,40 +16,36 @@
 
         .login-container {
             background: #ffffff;
+            width: 360px;
             padding: 30px;
-            width: 350px;
             border-radius: 8px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
             text-align: center;
         }
 
-        .logo {
-            margin-bottom: 20px;
-        }
-
         .logo img {
-            width: 100px;
+            width: 150px;
+            margin-bottom: 15px;
         }
 
         h2 {
             margin-bottom: 20px;
-            color: #333;
+            color: #1f3c88;
         }
 
-        input[type="text"],
-        input[type="password"] {
+        input {
             width: 100%;
             padding: 10px;
             margin: 10px 0;
-            border-radius: 5px;
             border: 1px solid #ccc;
+            border-radius: 5px;
             font-size: 14px;
         }
 
         button {
             width: 100%;
             padding: 10px;
-            background: #007BFF;
+            background: #1f3c88;
             color: #fff;
             border: none;
             border-radius: 5px;
@@ -58,10 +54,10 @@
         }
 
         button:hover {
-            background: #0056b3;
+            background: #162f6b;
         }
 
-        .footer-text {
+        .footer {
             margin-top: 15px;
             font-size: 12px;
             color: #777;
@@ -71,9 +67,10 @@
 <body>
 
     <div class="login-container">
+
+        <!-- KPRCAS Logo -->
         <div class="logo">
-            <!-- Replace logo.png with your logo file -->
-            <img src="mylogo.png" alt="my clg Logo">
+            <img src="kprcas.png" alt="KPRCAS Logo">
         </div>
 
         <h2>Login</h2>
@@ -84,10 +81,6 @@
             <button type="submit">Login</button>
         </form>
 
-        <div class="footer-text">
-            © 2025 Your Company
-        </div>
-    </div>
+        <div class="footer">
+            ©
 
-</body>
-</html>
